@@ -1,0 +1,4 @@
+- [x] Update ENCODER_PATH in config.py to "encoder.pkl"
+- [x] Update ENCODER_PATH and DATA_PATH in app.py
+- [x] Fix encoder loading and usage in app.py for single OneHotEncoder
+- [x] Add missing import for np in predict.py
